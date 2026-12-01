@@ -1,0 +1,59 @@
+body {
+    direction: rtl;
+    text-align: center;
+    max-width: 900px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+h2, h3 {
+    text-align: center;
+    margin: 25px 0 15px;
+    color: #174a7e;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 10px auto;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 22px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #1769aa;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #104d80;
+}
+
+#studentsList, #mercyReport {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000015;
+    text-align: center;
+    font-size: 17px;
+}
+
+#errorMessage {
+    color: red;
+    text-align: center;
+    margin: 10px;
+}
